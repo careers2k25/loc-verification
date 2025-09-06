@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location Verification - TriNet Inc</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Verification Section -->
+        <div class="verification-section">
+            <div class="verification-header">
+                <div class="location-icon">📍</div>
+                <h2>Location Verification</h2>
+                <p>Verify your location to continue</p>
+            </div>
+
+            <div class="location-card">
+                <div class="location-info">
+                    <div class="pin-small">📍</div>
+                    <div class="location-details">
+                        <h3>Current Location</h3>
+                        <p class="lat-lng">
+                            <span>Lat: <span id="current-lat">--</span></span><br>
+                            <span>Lng: <span id="current-lng">--</span></span>
+                        </p>
+                        <p class="address" id="current-address">Detecting location...</p>
+                    </div>
+                </div>
+
+                <div class="status-message" id="status-message">
+                    <div class="loading">🔄 Detecting your location...</div>
+                </div>
+            </div>
+
+            <div class="warning-message" id="warning-message" style="display: none;">
+                ⚠️ You must be within TriNet Inc to mark your attendance
+            </div>
+
+            <button class="verify-btn" id="verify-btn" disabled>
+                Verify & Continue →
+            </button>
+
+            <button class="refresh-btn" id="refresh-btn">
+                🔄 Refresh Location
+            </button>
+
+            <button class="other-method-btn" id="other-method-btn">
+                📱 Other Method
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
