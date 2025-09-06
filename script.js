@@ -9,7 +9,7 @@ const TARGET_LOCATION = {
 };
 
 // Geofence radius in meters (adjust as needed)
-const GEOFENCE_RADIUS = 1000; // 1km radius
+const GEOFENCE_RADIUS = 100; // 100m radius
 
 let currentPosition = null;
 let map = null;
